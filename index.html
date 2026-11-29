@@ -1,0 +1,292 @@
+<html>
+<head>
+<script src="functions.js"></script>
+<script src="transitions.js"></script>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="popups.css">
+<link rel="shortcut icon" href="icon.png" type="image/x-icon">
+</head>
+<body>
+<meta name="viewport" content="width=device-width,initial-scale: 1.0">
+<div id="header">
+    <div class="headeroption" onclick="gotopage(1)">
+        خانه
+        <span class="hover-line"></span>
+    </div>
+    <div class="headeroption" onclick="gotopage(2)">
+        خرید
+        <span class="hover-line"></span>
+    </div>
+    <div class="headeroption" onclick="gotopage(3)">
+        ورود
+        <span class="hover-line"></span>
+    </div>
+    <div class="headeroption" onclick="gotopage(4)">
+        تماس
+        <span class="hover-line"></span>
+    </div>
+    <div class="headeroption" onclick="gotopage(5)">
+        درباره
+        <span class="hover-line"></span>
+    </div>
+</div>
+<div id="content">
+    <div class="page" id="home">
+    <div class="home-content">
+        
+        <div class="home-text">
+            <p>
+                به وب‌سایت ما خوش آمدید! این وب‌سایت در واقع یک نمونه‌ی آزمایشی (Sample) برای یک فروشگاه خرید محصولات تکنولوژی و دیجیتال طراحی و ساخته شده است. هدف از ساخت این پروژه، شبیه‌سازی یک تجربه خرید مدرن، سریع و لذت‌بخش برای علاقه‌مندان به گجت‌ها، لوازم جانبی کامپیوتر، موبایل و سایر فناوری‌های روز دنیاست.
+            </p>
+            <div class="home-buttons">
+                <button class="glass-btn" onclick="gotopage(2)">مشاهده فروشگاه</button>
+            </div>
+        </div>
+
+        <div class="home-text">
+            <p>
+                اما سازنده این وب‌سایت چه کسی است؟ این پروژه توسط یک دختر خلاق و پرانرژی ساخته شده است که در حال حاضر مشغول تحصیل در رشته برنامه‌نویسی و دنیای شیرین کدنویسی است. او عاشق یادگیری زبان‌های برنامه‌نویسی جدید، طراحی رابط کاربری و ساخت وب‌سایت‌های زیباست.
+            </p>
+            <div class="home-buttons">
+                <button class="glass-btn" onclick="gotopage(5)">بیشتر درباره من بدانید</button>
+            </div>
+        </div>
+
+        <div class="home-text">
+            <p>
+                اگرچه این وب‌سایت یک نمونه آزمایشی است، اما تمام تلاش سازنده بر این بوده که جزئیات به بهترین شکل ممکن پیاده‌سازی شوند. از طراحی هدر شیشه‌ای (Glassmorphism) گرفته تا انیمیشن‌های ساده و روان، همه و همه نشان‌دهنده‌ی عشق و علاقه او به برنامه‌نویسی است. او هنوز در ابتدای مسیر است و هر روز چیزهای جدیدی یاد می‌گیرد.
+            </p>
+        </div>
+
+        <div class="home-text">
+            <p>
+                <strong>روش کار او چگونه است؟</strong> او معمولاً کارهایش را با برنامه‌ریزی دقیق و طراحی اولیه در ذهن یا روی کاغذ شروع می‌کند. سپس به سراغ کدنویسی می‌رود و سعی می‌کند از جدیدترین تکنولوژی‌ها استفاده کند. او به جزئیات بسیار اهمیت می‌دهد؛ از انتخاب رنگ‌ها و فونت‌ها گرفته تا انیمیشن‌های ریز و تعاملات کاربری.
+            </p>
+        </div>
+
+        <div class="home-text">
+            <p>
+                <strong>پروژه‌های جانبی و علاقه‌مندی‌ها:</strong> جدا از این فروشگاه، او روی پروژه‌های کوچک و بزرگ دیگری هم کار می‌کند. از ساخت ربات‌های ساده تلگرام و ابزارهای اتوماسیون گرفته تا طراحی پنل‌های مدیریتی و بازی‌های تحت وب. او همیشه در حال یادگیری است و دوست دارد دانش خود را با دیگران به اشتراک بگذارد.
+            </p>
+        </div>
+
+        <div class="home-text">
+            <p>
+                در پایان، امیدواریم که از گشت و گذار در این وب‌سایت لذت ببرید. اگر سوالی دارید یا دوست دارید با ما در ارتباط باشید، می‌توانید از طریق صفحه تماس با ما پیام بفرستید. همچنین اگر مایل به همکاری یا سفارش پروژه هستید، خوشحال می‌شویم بشنویم.
+            </p>
+            <div class="home-buttons">
+                <button class="glass-btn" onclick="gotopage(4)">تماس با ما</button>
+                <button class="glass-btn" onclick="gotopage(3)">ورود به حساب</button>
+            </div>
+        </div>
+
+    </div>
+    </div>
+
+
+
+
+
+    <div style="display: none;" style="overflow-y: auto;" class="page" id="shop">
+        <div class="page shop-page" id="shop">
+<div class="shop-content">
+        
+        <h1 class="shop-title">فروشگاه سخت‌افزار</h1>
+
+        <section class="shop-section">
+            <h2 class="section-title">پیشنهادهای ویژه امروز</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSH2Lce4m2lfT4HVvDorgzfh4h_U-_97Su5LsoBnMqnRDXSTBPKHN4ScHgm&s=10');" role="img" aria-label="کارت گرافیک"></div>
+                    <h3 class="product-name">کارت گرافیک Gigabyte Aorus RTX</h3>
+                    <p class="product-price">۱۲,۵۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQW1G4zavT4LGdUr54FgIpuuimYoZqGbDiZjujTRRxHOA&s=10');" role="img" aria-label="پردازنده"></div>
+                    <h3 class="product-name">پردازنده AMD Ryzen 9</h3>
+                    <p class="product-price">۸,۹۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFccANifbRYLqD5H9CFuxlVSprUvJ5GTV84C_1Px3ieQ&s=10');" role="img" aria-label="کیبورد گیمینگ"></div>
+                    <h3 class="product-name">کیبورد مکانیکال RGB</h3>
+                    <p class="product-price">۲,۳۰۰,۰۰۰ تومان</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-section">
+            <h2 class="section-title">جدیدترین محصولات</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8aLlNOrqsL4VlCzfwPBzd5olqV6kkI_yr9BdjWuZgFiY0vVwvXHiCj74&s=10'); background-position: center center; background-size: cover;" role="img" aria-label="ماوس گیمینگ"></div>
+                    <h3 class="product-name">ماوس گیمینگ بی‌سیم</h3>
+                    <p class="product-price">۱,۸۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSIiS6-zigvJ9Qqq3EpLCKqQiQguAo3gzYthRstbT0s--Avp0izNboEunUq&s=10'); background-position: center center; background-size: cover;" role="img" aria-label="هارد SSD"></div>
+                    <h3 class="product-name">هارد SSD NVMe یک ترابایتی</h3>
+                    <p class="product-price">۳,۲۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpI0eV9WRWNodE5Nhy6EgBF2qxxOmxqKza-2umUkznCg&s=10'); background-position: center center; background-size: cover;" role="img" aria-label="مانیتور"></div>
+                    <h3 class="product-name">مانیتور گیمینگ ۲۷ اینچ</h3>
+                    <p class="product-price">۱۵,۰۰۰,۰۰۰ تومان</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="shop-section">
+            <h2 class="section-title">محصولات مفید و پرکاربرد</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://takht-jamshid.com/uploads/Gamemax/Iceburg%20120%20White%207.webp'); background-position: center center; background-size: cover;" role="img" aria-label="خنک‌کننده CPU"></div>
+                    <h3 class="product-name">خنک‌کننده مایع CPU</h3>
+                    <p class="product-price">۴,۵۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://dkstatics-public.digikala.com/digikala-products/437a58ae850c970581845046bd4731607db09802_1699095087.jpg?x-oss-process=image/resize,m_lfit,h_800,w_800/quality,q_90'); background-position: center center; background-size: cover;" role="img" aria-label="رم"></div>
+                    <h3 class="product-name">رم DDR5 32GB</h3>
+                    <p class="product-price">۵,۲۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdlCvl4E7-ODH0LR8fcuzWSuQkHlDZrDKKY99FuDA_7GWM8_AwshZPNDD1&s=10'); background-position: center center; background-size: cover;" role="img" aria-label="هدست"></div>
+                    <h3 class="product-name">هدست گیمینگ ۷.۱</h3>
+                    <p class="product-price">۲,۱۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRDDw_BZ4SA879JncTQJakkMKrXzXuAGtWsInWkH3Sb5A&s'); background-position: center center; background-size: cover;" role="img" aria-label="پاور"></div>
+                    <h3 class="product-name">منبع تغذیه ۸۵۰ وات</h3>
+                    <p class="product-price">۳,۸۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSZP-6y2Z3WoUGm-RahnsKLysmp26RVxJGKMm4908ohzA&s=10'); background-position: center center; background-size: cover;" role="img" aria-label="مادربرد"></div>
+                    <h3 class="product-name">مادربرد ASUS ROG</h3>
+                    <p class="product-price">۹,۷۰۰,۰۰۰ تومان</p>
+                </div>
+                <div class="product-card">
+                    <div class="product-img" style="background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNOjAhA6UeYkJMOFHz3I0i6B8O2fTohpIeE0BikXBhub8h8zDrjoo7ZeI&s=10'); background-position: center center; background-size: cover;" role="img" aria-label="کیس"></div>
+                    <h3 class="product-name">کیس گیمینگ با پنل شیشه‌ای</h3>
+                    <p class="product-price">۲,۹۰۰,۰۰۰ تومان</p>
+                </div>
+            </div>
+        </section>
+
+    </div>
+</div>
+    </div>
+
+
+
+
+    <div style="display: none;" class="page" id="signin">
+        <div class="page signin-page" id="signin">
+    <div class="signin-content">
+        
+        <h1 class="signin-title">ورود به حساب کاربری</h1>
+        
+        <form id="signin-form" class="signin-form" onsubmit="return false;">
+            
+            <div class="input-group">
+                <label for="username">نام کاربری</label>
+                <input type="text" id="username" name="username" placeholder="نام کاربری خود را وارد کنید" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">رمز عبور</label>
+                <input type="password" id="password" name="password" placeholder="رمز عبور خود را وارد کنید" required>
+            </div>
+
+            <div id="signin-message" class="signin-message"></div>
+
+            <button type="submit" id="signin-btn" class="signin-btn">ورود</button>
+            
+        </form>
+        
+    </div>
+</div>
+    </div>
+
+
+
+
+    <div style="display: none;" class="page" id="contact">
+        <div class="page contact-page" id="contact">
+    <div class="contact-content">
+        
+        <h1 class="contact-title">ارتباط با ما</h1>
+        
+        <p class="contact-text">
+            سلام! خوشحالیم که به صفحه ارتباط با ما اومدی. ما همیشه دوست داریم نظرات، انتقادات و پیشنهادات شما رو بشنویم. اگه سوالی داری، اگه یه باگ خنده‌دار توی سایت پیدا کردی، یا حتی اگه فقط می‌خوای بگی از طراحی سایت خوشت اومده، از راه‌های زیر می‌تونی با ما در تماس باشی. تیم ما (که فعلاً فقط یک نفر است!) همیشه آماده پاسخگویی به شماست. پس در تماس بودن با ما رو فراموش نکنید!
+        </p>
+
+        <div class="contact-info-grid">
+            
+            <div class="contact-card">
+                <h3 class="contact-label">شماره تماس مستقیم</h3>
+                <p class="contact-value" dir="ltr">+98930-bullshit</p>
+            </div>
+
+            <div class="contact-card">
+                <h3 class="contact-label">ایمیل پشتیبانی</h3>
+                <p class="contact-value" dir="ltr">support@bullshit-store.com</p>
+            </div>
+
+            <div class="contact-card">
+                <h3 class="contact-label">صفحه گیت‌هاب</h3>
+                <p class="contact-value" dir="ltr">github: zari.github.io</p>
+            </div>
+
+            <div class="contact-card">
+                <h3 class="contact-label">آدرس دفتر مرکزی (فیزیکی)</h3>
+                <p class="contact-value">تهران، خیابان خیالی، کوچه برنامه‌نویس‌ها، پلاک ۴۰۴، طبقه منفی یک</p>
+            </div>
+
+        </div>
+
+        <p class="contact-text">
+            لطفاً توجه داشته باشید که ما به تمامی ایمیل‌ها و پیام‌ها در اسرع وقت پاسخ می‌دهیم. اما اگر پیام شما شامل کدهای جاوااسکریپت خرابکارانه باشد، ممکن است کمی طول بکشد تا کدها را دیباگ کنیم و پاسخ دهیم! شوخی کردیم، ما عاشق کد هستیم. همچنین اگر پیشنهادی برای بهبود بخش فروشگاه دارید، حتماً به ما بگویید. ما در حال حاضر در حال کار روی نسخه بعدی سایت هستیم و نظرات شما می‌تواند مسیر ما را روشن‌تر کند. 
+        </p>
+
+        <p class="contact-text">
+            از اینکه این نمونه سایت رو بررسی می‌کنید از شما صمیمانه سپاسگزاریم. اگر قصد همکاری یا استخدام ما را دارید، لطفاً از طریق ایمیل با ما در ارتباط باشید و رزومه خود را ارسال کنید. ما همیشه به دنبال استعدادهای جدید در حوزه برنامه‌نویسی و طراحی هستیم. منتظر شنیدن صدای شما هستیم! موفق باشید.
+        </p>
+
+    </div>
+</div>
+    </div>
+
+
+
+
+    <div style="display: none;" class="page" id="about">
+        <div class="about-page">
+            <div class="about-content">
+                
+                <h1 class="about-title">درباره ما</h1>
+                
+                <div class="about-text">
+                    به صفحه "درباره ما" خوش آمدید! اینجا جایی است که می‌توانید با داستان پشت این وب‌سایت، اهداف ما و شخصی که این مسیر را آغاز کرده، بیشتر آشنا شوید. این وب‌سایت در واقع یک نمونه‌ی آزمایشی (Sample) برای یک فروشگاه خرید محصولات تکنولوژی و دیجیتال طراحی و ساخته شده است. هدف از ساخت این پروژه، شبیه‌سازی یک تجربه خرید مدرن، سریع و لذت‌بخش برای علاقه‌مندان به گجت‌ها، لوازم جانبی کامپیوتر، موبایل و سایر فناوری‌های روز دنیاست.
+                </div>
+
+                <div class="about-text">
+                    اما سازنده این وب‌سایت چه کسی است؟ این پروژه توسط یک دختر خلاق و پرانرژی ساخته شده است که در حال حاضر مشغول تحصیل در رشته برنامه‌نویسی و دنیای شیرین کدنویسی است. او عاشق یادگیری زبان‌های برنامه‌نویسی جدید، طراحی رابط کاربری و ساخت وب‌سایت‌های زیباست. این وب‌سایت در واقع یکی از پروژه‌های تمرینی و شخصی اوست که با هدف به چالش کشیدن مهارت‌های خود در زمینه طراحی فرانت‌اند (Front-end) و پیاده‌سازی المان‌های گرافیکی و تعاملی ساخته شده است.
+                </div>
+
+                <div class="about-text">
+                    اگرچه این وب‌سایت یک نمونه آزمایشی است، اما تمام تلاش سازنده بر این بوده که جزئیات به بهترین شکل ممکن پیاده‌سازی شوند. از طراحی هدر شیشه‌ای (Glassmorphism) گرفته تا انیمیشن‌های ساده و روان و افکت‌های نورانی روی کارت‌ها، همه و همه نشان‌دهنده‌ی عشق و علاقه او به برنامه‌نویسی است. او هنوز در ابتدای مسیر است و هر روز چیزهای جدیدی یاد می‌گیرد.
+                </div>
+
+                <div class="about-text">
+                    ما معتقدیم که تکنولوژی می‌تواند زندگی را راحت‌تر و هیجان‌انگیزتر کند. از این رو، تلاش ما در این فروشگاه فرضی، ارائه بهترین و باکیفیت‌ترین سخت‌افزارها به کاربران است. امیدواریم که از گشت و گذار در این وب‌سایت لذت ببرید و ما را در این مسیر همراهی کنید. با تشکر از حضور شما!
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+
+
+
+</div>
+</body>
+</html>
